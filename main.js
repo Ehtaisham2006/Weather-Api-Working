@@ -61,16 +61,16 @@ const getWeather = async () => {
     const weatherIcon = document.getElementById("weather-icon");
     const condition = data.current.condition.text.toLowerCase();
 
-    if (condition.includes("../clear")) {
-      weatherIcon.src = "../clear.png";
+    if (condition.includes("clear")) {
+      weatherIcon.src = "./clear.png";
     } else if (condition.includes("cloud")) {
-      weatherIcon.src = "../cloud.png";
+      weatherIcon.src = "./cloud.png";
     } else if (condition.includes("mist")) {
-      weatherIcon.src = "../mist.png";
+      weatherIcon.src = "./mist.png";
     } else if (condition.includes("rain")) {
-      weatherIcon.src = "../rain.png";
+      weatherIcon.src = "./rain.png";
     } else {
-      weatherIcon.src = "../cloud.png";
+      weatherIcon.src = "./cloud.png";
     }
   } catch (error) {
     console.log("Error occurred: ", error);

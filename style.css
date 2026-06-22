@@ -1,5 +1,4 @@
 
-
 * {
   margin: 0;
   padding: 0;
@@ -12,11 +11,14 @@ body {
   height: 100vh;
   justify-content: center;
   align-items: center;
-  background: url("../background.jpg") no-repeat;
+  background: url("./backImage.jpg") no-repeat;
   background-size: cover;
   background-position: center;
 }
-
+body.swal2-shown {
+  height: 100vh !important;
+  overflow: hidden !important;
+}
 .container {
   position: relative; 
   height: 520px;
@@ -146,3 +148,4 @@ img {
   font-weight: bold; 
   font-family: sans-serif;
 }
+
